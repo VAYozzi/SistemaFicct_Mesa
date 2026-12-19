@@ -22,8 +22,6 @@ target/
 .DS_Store
 Thumbs.db
 
-# Configuración local de Claude Code
-.claude/settings.local.json
 
 # Documentos de referencia con datos reales (boletas, cartas, oferta y planificación personal): no se versionan
 /docs/documentos cartas/

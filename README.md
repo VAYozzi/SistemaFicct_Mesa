@@ -216,4 +216,4 @@ docker run --rm sistema-ficct-ocr:pruebas python -m pytest -q
 - No versionar `.env`, credenciales ni datos reales de estudiantes, docentes o currículums (ni en fixtures, pruebas o logs).
 - El esquema de base de datos solo cambia con migraciones de Flyway en `apps/api/src/main/resources/db/migration`.
 - La autorización se verifica en la API; el cliente web no es control de acceso.
-- Antes de implementar una función, seguir [CLAUDE.md](CLAUDE.md) y [docs/SDD_INDEX.md](docs/SDD_INDEX.md).
+- Antes de implementar una función, seguir [docs/SDD_INDEX.md](docs/SDD_INDEX.md).
