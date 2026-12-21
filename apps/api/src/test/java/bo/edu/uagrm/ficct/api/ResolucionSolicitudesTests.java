@@ -78,7 +78,8 @@ class ResolucionSolicitudesTests extends PruebaIntegracionApi {
 
   @Test
   void verificar_requisitos_guarda_los_cambios_con_historial_y_no_bloquea() throws Exception {
-    JsonNode s = registrar(solicitud("TRASPASO", "Estudiante ficticio", "REQ-1", 60));
+    // No se usa TRASPASO: SolicitudesTests le registra versiones de catálogo en la base compartida.
+    JsonNode s = registrar(solicitud("CAMBIO_RESIDENCIA", "Estudiante ficticio", "REQ-1", 60));
     String ruta = "/api/solicitudes/" + id(s) + "/requisitos";
     long primero = s.get("requisitos").get("requisitos").get(0).get("id").asLong();
     long segundo = s.get("requisitos").get("requisitos").get(1).get("id").asLong();
